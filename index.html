@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="An endless Snake game. Eat, grow, and keep going.">
+  <title>Never-Ending Snake</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">S</span><span>snake<span class="green">.</span></span></a>
+      <div class="top-note"><i class="live-dot"></i> ENDLESS MODE</div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">THE CLASSIC, WITHOUT THE GAME OVER</p>
+      <h1>Keep moving<span class="green">.</span></h1>
+      <p class="subtitle">Eat. Grow. Find your rhythm. There is no game over.</p>
+    </section>
+
+    <section class="game-card" aria-label="Snake game">
+      <div class="stats">
+        <div><span class="stat-label">SCORE</span><strong id="score">000</strong></div>
+        <div class="status-pill"><i class="live-dot"></i><span id="status">READY</span></div>
+        <div class="best"><span class="stat-label">BEST</span><strong id="best">000</strong></div>
+      </div>
+
+      <div class="board-wrap">
+        <canvas id="board" width="600" height="600" aria-label="Snake game board"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-icon">↗</div>
+          <h2>Ready when you are.</h2>
+          <p>Use the arrow keys or WASD to move.</p>
+          <button id="startButton" class="primary-button">Start game <span>→</span></button>
+        </div>
+      </div>
+
+      <div class="game-footer">
+        <span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> Move</span>
+        <span><kbd>SPACE</kbd> Pause</span>
+        <span><kbd>R</kbd> Restart</span>
+      </div>
+    </section>
+
+    <section class="below">
+      <article class="tip"><span class="tip-icon">✳</span><div><strong>Walls are portals</strong><p>Leave one edge and appear on the other.</p></div></article>
+      <article class="tip"><span class="tip-icon">∞</span><div><strong>No collisions</strong><p>Your snake can cross itself. Keep collecting food.</p></div></article>
+    </section>
+
+    <footer>MADE FOR THE LONG RUN <span>·</span> NEVER-ENDING SNAKE</footer>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
